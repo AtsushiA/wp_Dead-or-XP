@@ -21,6 +21,10 @@ Text Domain: Dead or XP
 * Public Domain
 */
 
+if ( ! defined( 'ABSPATH' ) ) {
+  exit;
+}
+
 $DeadorXp = new DeadorXp();
 
 class DeadorXp
