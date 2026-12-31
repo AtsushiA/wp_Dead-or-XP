@@ -1,14 +1,14 @@
 <?php
 /**
  * @package Dead or XP
- * @version 0.0.1
+ * @version 0.0.2
  */
 /*
 Plugin Name: Dead or XP
 Plugin URI: http://www.next-season.net/
 Description: This is a plugin for displaying an alert notification to WindowsXP Users.
 Author: Atsushi Ando
-Version: 0.0.1
+Version: 0.0.2
 Plugin URI: http://www.next-season.net/
 Text Domain: Dead or XP
 */
@@ -30,7 +30,7 @@ $DeadorXp = new DeadorXp();
 class DeadorXp
 {
 
-  const VERSION = '0.0.1';
+  const VERSION = '0.0.2';
 
   function __construct()
   {
